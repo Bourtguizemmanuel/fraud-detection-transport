@@ -1,0 +1,10 @@
+homes.csv
+homes_v2.csv
+personnel_geocode.csv
+activite_enrichie.csv
+alertes_fraude.csv
+resume_alertes.csv
+*.csv
+*.html
+*.ipynb
+temps\ de\ service*
